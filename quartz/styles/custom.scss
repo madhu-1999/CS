@@ -131,3 +131,42 @@ li[data-task="I"] > input[type="checkbox"] {
   color: #b16286 !important;
   accent-color: #b16286 !important;
 }
+
+/* Custom task markers using data-task-char (and fallback data-task) */
+li.task-list-item:is([data-task-char="k"], [data-task="k"]) > p > input.checkbox-toggle,
+li.task-list-item:is([data-task-char="k"], [data-task="k"]) > input.checkbox-toggle,
+li.task-list-item:is([data-task-char="?"], [data-task="?"]) > p > input.checkbox-toggle,
+li.task-list-item:is([data-task-char="?"], [data-task="?"]) > input.checkbox-toggle {
+  appearance: none;
+  -webkit-appearance: none;
+  background: none !important;
+  background-image: none !important;
+  mask-image: none !important;
+  -webkit-mask-image: none !important;
+  border: none !important;
+  box-shadow: none !important;
+  position: relative;
+}
+
+/* Key marker (k) */
+li.task-list-item:is([data-task-char="k"], [data-task="k"]) > p > input.checkbox-toggle::after,
+li.task-list-item:is([data-task-char="k"], [data-task="k"]) > input.checkbox-toggle::after {
+  content: "🔑";
+  position: relative;
+  display: inline-block;
+  color: #fabd2f;
+  font-size: 0.9rem;
+  line-height: 1;
+}
+
+/* Question marker (?) */
+li.task-list-item:is([data-task-char="?"], [data-task="?"]) > p > input.checkbox-toggle::after,
+li.task-list-item:is([data-task-char="?"], [data-task="?"]) > input.checkbox-toggle::after {
+  content: "?";
+  position: relative;
+  display: inline-block;
+  color: #e87d3e;
+  font-weight: 700;
+  font-size: 0.95rem;
+  line-height: 1;
+}
