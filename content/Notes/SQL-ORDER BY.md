@@ -11,9 +11,9 @@ prerequisite:
 aliases:
 ---
 
-# `ORDER BY`
 
-- [i] ASC is default, so it can be omitted.
+# `ORDER BY`
++ [i] ASC is default, so it can be omitted.
 
 ```sql
 SELECT
@@ -38,16 +38,14 @@ ORDER BY
   last_name DESC
 LIMIT 5;
 ```
-
 ## With `NULL`
-
 When you sort rows that contain `NULL`, you can specify the order of `NULL` by using the `NULLS FIRST` or `NULLS LAST` option of the ORDER BY clause:
 
 ```sql
 ORDER BY sort_expresssion [ASC | DESC] [NULLS FIRST | NULLS LAST]
 ```
 
-- [*] The `NULLS FIRST` option places NULL before other non-null values
++ [*] The `NULLS FIRST` option places NULL before other non-null values
 
 ```sql
 --List rentals and prioritize those that have not been returned
@@ -57,8 +55,7 @@ ORDER BY return_date ASC NULLS FIRST
 LIMIT 5;
 ```
 
-- [*] The `NULLS LAST` option places NULL after other non-null values.
-
++ [*] The `NULLS LAST` option places NULL after other non-null values.
 ```sql
 --List all films and their return dates, showing those already returned first.
 SELECT rental_id, return_date

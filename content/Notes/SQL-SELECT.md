@@ -23,7 +23,6 @@ SELECT actor_id
 FROM actor
 LIMIT 5;
 ```
-
 ## Select All Columns
 
 ```sql
@@ -36,10 +35,8 @@ SELECT *
 FROM actor
 LIMIT 5;
 ```
-
 ## Select with Expression
-
-**AS** keyword is used to provide column alias
+__AS__ keyword is used to provide column alias
 
 ```sql
 SELECT expr AS column_alias
@@ -56,7 +53,7 @@ FROM
 LIMIT 5;
 ```
 
-If column alias contains **spaces** then surround it with " ".
+If column alias contains __spaces__ then surround it with " ".
 
 ```sql
 SELECT
@@ -72,11 +69,8 @@ LIMIT 5;
 SELECT t1.column1, t2.column2, ...
 FROM table1 t1, table2 t2
 ```
-
 This performs a cross join.
-
 ## Select Distinct
-
 The `DISTINCT` subclause removes duplicate rows from result set.
 
 ```sql
@@ -113,8 +107,7 @@ ORDER BY film_id
 LIMIT 5;
 ```
 
-> [!WARNING] We **cannot** specify that the `DISTINCT` subclause should only be applied on a subset of columns in the `SELECT`clause.
-
+>[!WARNING] We __cannot__ specify that the `DISTINCT` subclause should only be applied on a subset of columns in the `SELECT`clause.
 ```sql
 SELECT
 -- Distinct on column1 & column2 but not on column3. This is NOT valid.
@@ -122,9 +115,7 @@ SELECT
 FROM
    table_name;
 ```
-
 ## Select Distinct On
-
 The `DISTINCT ON` subclause removes duplicate rows from result set, based on the subset of columns in `SELECT` clause
 
 ```sql
@@ -142,12 +133,11 @@ ORDER BY
 
 The _first_ unique entry of specified columns in `DISTINCT ON` clause is picked as _representative_.
 Without the`ORDER BY` clause, the _first_ unique entry is picked randomly.
-
 ### `DISTINCT` Vs `DISTINCT ON`
 
 <u>Table:</u> rental
 
-| **rental\_id** | **customer\_id** | **rental\_date** |
+| **rental_id** | **customer_id** | **rental_date** |
 | ------------- | --------------- | --------------- |
 | 101           | 1               | 2026-05-10      |
 | 102           | 1               | 2026-05-03      |
@@ -161,7 +151,6 @@ Without the`ORDER BY` clause, the _first_ unique entry is picked randomly.
 | 110           | 6               | 2026-08-19      |
 
 `DISTINCT` treats the pair `(customer_id, rental_date)` as a single unit. It removes exact duplicate pairs (like `rental_id` 107 and 108) while keeping multiple dates per customer:
-
 ```sql
 SELECT DISTINCT customer_id, rental_date 
 FROM rental 
@@ -169,7 +158,8 @@ ORDER BY customer_id
 LIMIT 5;
 ```
 
-| customer\_id | rental\_date |
+
+| customer_id | rental_date |
 | ----------- | ----------- |
 | 1           | 2026-05-10  |
 | 1           | 2026-05-03  |
@@ -191,7 +181,7 @@ ORDER BY customer_id, rental_date ASC
 LIMIT 5;
 ```
 
-| customer\_id | rental\_date |
+| customer_id | rental_date |
 | ----------- | ----------- |
 | 1           | 2026-05-03  |
 | 2           | 2026-05-20  |

@@ -29,9 +29,9 @@ GROUP BY
    ...;
 ```
 
-- [!] All **unaggregated** columns **MUST** be included in the `GROUP BY` clause.
-  The following query does not work since `city_of_delivery` is not included in the `GROUP BY` clause.
-
+ + [!] All **unaggregated** columns **MUST** be included in the `GROUP BY` clause.
+ The following query does not work since `city_of_delivery` is not included in the `GROUP BY` clause.
+ 
 ```sql
 SELECT
   country_of_delivery,
@@ -42,37 +42,32 @@ FROM
 GROUP BY 
     country_of_delivery;
 ```
-
 # Aggregations
-
 [^1]
-
 ## `COUNT`
 
-- [*] `COUNT(*)`: Count the number of rows in the table.
++ [*] `COUNT(*)`: Count the number of rows in the table.
 
 ```sql
 SELECT COUNT(*)
 FROM rental;
 ```
 
-- [*] `COUNT(expr)`: Count the number of **non-null** values in a given column/expression.
++ [*] `COUNT(expr)`: Count the number of **non-null** values in a given column/expression. 
 
 ```sql
 SELECT COUNT(return_date)
 FROM rental;
 ```
 
-- [*] `COUNT(DISTINCT column)`: Count the number of distinct values in a column.
++ [*] `COUNT(DISTINCT column)`: Count the number of distinct values in a column.
 
 ```sql
 SELECT COUNT(district) - COUNT(DISTINCT district) AS Null_district_count
 FROM address
 ```
-
 ## `SUM`
-
-- [*] `SUM(expr)`: Sum of all **non-null** values in a column/expression.
++ [*] `SUM(expr)`: Sum of all **non-null** values in a column/expression.
 
 ```sql
 --Find total replacement cost for films longer than 2 hours in the inventory.
@@ -84,7 +79,7 @@ WHERE
     length > 120;
 ```
 
-- [*] `SUM(DISTINCT col)`: Sum of all **non-null, unique** values in a given column.
++ [*] `SUM(DISTINCT col)`: Sum of all **non-null, unique** values in a given column.
 
 ```sql
 -- Find the sum of unique payment amounts processed by each staff member
@@ -96,11 +91,9 @@ FROM
 GROUP BY 
     staff_id;
 ```
-
 ## `AVG`
-
-- [!] `AVG(expr)` ignores `NULL` values in its calculation, returning a value that deviates from the _true_ average.
-  - [I] The solution is to convert `NULL` values to a sentinel value which `AVG` does not ignore during its calculation.
++ [!] `AVG(expr)` ignores `NULL` values in its calculation, returning a value that deviates from the _true_ average.
+	+ [I] The solution is to convert `NULL` values to a sentinel value which `AVG` does not ignore during its calculation.
 
 ```sql
 SELECT 
@@ -115,25 +108,19 @@ FROM
 GROUP BY 
     staff_id;
 ```
-
 ## `MIN`
-
-- [*] `MIN(expr)` : Returns the minimum value.
++ [*] `MIN(expr)` : Returns the minimum value.
 
 ```sql
 SELECT MIN(spend) FROM product_spend;
 ```
-
 ## `MAX`
-
-- [*] `MAX(expr)` : Returns the maximum value.
++ [*] `MAX(expr)` : Returns the maximum value.
 
 ```sql
 SELECT MAX(spend) FROM product_spend;
 ```
-
 # `HAVING` Clause
-
 [^2]
 This clause allows us to filter on the basis of aggregated values.
 
@@ -161,14 +148,12 @@ HAVING
 ORDER BY 
     total_spent DESC;
 ```
-
 ## [`WHERE`](Notes/SQL-WHERE.md) Vs `HAVING`
-
 |                       | WHERE                      | HAVING                                |
 | --------------------- | -------------------------- | ------------------------------------- |
 | When It Filters       | Values **BEFORE** Grouping | Values **AFTER** Grouping             |
 | Operates On Data From | Individual Rows            | Aggregated Values from Groups of Rows |
 
-[^1]: [Aggregate Functions With Examples | SQL Tutorial](https://datalemur.com/sql-tutorial/sql-aggregate-functions)
+[^1]: [Aggregate Functions With Examples \| SQL Tutorial](https://datalemur.com/sql-tutorial/sql-aggregate-functions)
 
-[^2]: [SQL HAVING With Examples! | SQL Tutorial for Data Science & Analytics](https://datalemur.com/sql-tutorial/sql-having)
+[^2]: [SQL HAVING With Examples! \| SQL Tutorial for Data Science & Analytics](https://datalemur.com/sql-tutorial/sql-having)

@@ -11,8 +11,8 @@ prerequisite:
 aliases:
 ---
 
-# `LIMIT`/`OFFSET` Clause
 
+# `LIMIT`/`OFFSET` Clause
 ```sql
 SELECT
   select_list
@@ -38,9 +38,7 @@ ORDER BY
   film_id
 LIMIT 4 OFFSET 3;
 ```
-
 ## `FETCH` Clause
-
 `FETCH` is an alternative clause for `LIMIT`, which is typically more compatible with other database dialects.
 
 ```sql
