@@ -131,3 +131,42 @@ li[data-task="I"] > input[type="checkbox"] {
   color: #b16286 !important;
   accent-color: #b16286 !important;
 }
+
+/*Sidenotes component styling*/
+// Hide injected sidenotes on smaller viewports where standard footnotes work best
+aside.sidenote {
+  display: none;
+}
+
+@media all and (min-width: 1201px) {
+  // Hide the bottom footnote list on desktop since notes are in the margin
+  section[data-footnotes] {
+    display: none;
+  }
+
+  aside.sidenote {
+    display: block;
+    float: right;
+    clear: right;
+    width: 260px;
+    margin-right: -300px; // Aligns into the empty right sidebar column
+    margin-bottom: 1.25rem;
+    padding-left: 0.75rem;
+    border-left: 2px solid var(--lightgray);
+    font-size: 0.85rem;
+    line-height: 1.45;
+    color: var(--darkgray);
+
+    p {
+      margin: 0 0 0.5rem 0;
+      &:last-child {
+        margin-bottom: 0;
+      }
+    }
+
+    .sidenote-number {
+      font-weight: 600;
+      color: var(--secondary);
+    }
+  }
+}
