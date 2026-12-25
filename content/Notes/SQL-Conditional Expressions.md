@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-12-24 09:52
-modified: 2026-12-24 04:27
-published: 2026-12-25T00:27:13.684Z
+modified: 2026-12-24 04:42
+published: 2026-12-25T00:42:34.930Z
 tags:
   - sql
   - postgres
@@ -13,9 +13,10 @@ aliases:
 # `CASE` 
 [^1]
 + [k] Use to add conditional logic to queries.
-+ Similar to an `If/Else` expression, returning result when the first matching condition is found.
+> Similar to an `If/Else` expression, returning result when the first matching condition is found.
+
 + [?] When to use `CASE`?
-+ Use when you want to <mark style="background: #FF5582A6;">derive new columns</mark> for analytics.
+> Use when you want to <mark style="background: #FF5582A6;">derive new columns</mark> for analytics.
 
 ## Syntax
 
@@ -207,10 +208,11 @@ FROM Products;
 # `COALESCE`
 [^2]
 + [k] It returns the <mark style="background: #FF5582A6;">first <b>non-null</b> value</mark> from a list of expressions. 
-+ If all values are `NULL`, it returns `NULL`.
-+ The arguments must all be convertible to a common datatype, which will be the type of the result
+> If all values are `NULL`, it returns `NULL`.
+> The arguments must all be convertible to a common datatype, which will be the type of the result
+
 + [?] When to use?
-+ Use to handle `NULL` values or for complex fallback logic.
+> Use to handle `NULL` values or for complex fallback logic.
 ## Syntax
 ```sql
 --This returns `description` if it is not null, otherwise `short_description` if it is not null, otherwise `(none)`.
@@ -334,9 +336,10 @@ ORDER BY product_name
 # `NULLIF`
 [^3]
 + [k] It compares two values, if they are the <mark style="background: #FF5582A6;">same it returns <code>NULL</code> else</mark> it returns the <mark style="background: #FF5582A6;">first value</mark>.
+
 + [?] When to use?
-+ When you want to replace a value with `NULL` .
-+ When you want to hide certain results
+> When you want to replace a value with `NULL` .
+> When you want to hide certain results.
 ## Syntax
 
 ```sql
