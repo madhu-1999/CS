@@ -92,7 +92,7 @@ plugins:
       layout: modern
     layout:
       position: left
-      priority: 70
+      priority: 40
   - source: "@quartz-community/description"
     enabled: true
     order: 70
@@ -160,7 +160,7 @@ plugins:
   - source: "@quartz-community/graph"
     enabled: true
     layout:
-      position: lrft
+      position: left
       priority: 60
   - source: "@quartz-community/search"
     enabled: true
