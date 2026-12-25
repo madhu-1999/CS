@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-12-24 09:52
-modified: 2026-12-24 12:45
-published: 2026-12-24T20:45:39.315Z
+modified: 2026-12-24 04:07
+published: 2026-12-25T00:07:02.326Z
 tags:
   - sql
   - postgres
@@ -122,6 +122,7 @@ Imagine you are managing a support team. You have a table of tickets, and you wa
 | **Sarah**      | 2                   | 1                  | 1                    | 4                 |
 | **Mike**       | 1                   | 1                  | 0                    | 2                 |
 
+[^~note]
 ```sql
 SELECT 
     agent_name,
@@ -445,3 +446,5 @@ FROM products;
 [^2]: [How to Use the COALESCE() Function in SQL (With Examples) \| DataCamp](https://www.datacamp.com/tutorial/coalesce-sql-function)
 
 [^3]: [Medium](https://medium.com/@islamrwashdeh/sql-nullif-function-3608ef5d1660)
+
+[^~note]: We return `NULL` if condition fails, since `COUNT()` counts only non-null values. Thus, if a row fails the condition, it is skipped during counting.
