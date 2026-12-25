@@ -1,12 +1,13 @@
 ---
 publish: true
 created: 2026-12-24 09:52
-modified: 2026-12-24 04:52
-published: 2026-12-25T00:52:47.380Z
+modified: 2026-12-25 02:42
+published: 2026-12-25T22:42:13.926Z
 tags:
   - sql
   - postgres
 prerequisite:
+  - "[SQL-GROUP BY Clause](Notes/SQL-GROUP%20BY%20Clause.md)"
 aliases:
 ---
 
