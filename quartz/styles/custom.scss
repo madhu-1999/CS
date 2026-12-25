@@ -133,12 +133,24 @@ li[data-task="I"] > input[type="checkbox"] {
 }
 
 /*Sidenotes component styling*/
-// Hide injected sidenotes on smaller viewports where standard footnotes work best
-aside.sidenote {
+// Hide injected sidenotes and the heading on smaller viewports
+aside.sidenote,
+.sidenotes-heading {
   display: none;
 }
 
 @media all and (min-width: 1201px) {
+  // Style the injected "Footnotes" heading in the right sidebar
+  .sidenotes-heading {
+    display: block;
+    font-size: 1rem;
+    font-weight: 600;
+    margin: 0 0 0.75rem 0;
+    padding-bottom: 0.25rem;
+    border-bottom: 1px solid var(--lightgray);
+    color: var(--dark);
+  }
+
   // Hide the bottom footnote list on desktop since notes are in the margin
   section[data-footnotes] {
     display: none;
@@ -149,7 +161,7 @@ aside.sidenote {
     float: right;
     clear: right;
     width: 260px;
-    margin-right: -300px; // Aligns into the empty right sidebar column
+    margin-right: -300px;
     margin-bottom: 1.25rem;
     padding-left: 0.75rem;
     border-left: 2px solid var(--lightgray);
@@ -159,6 +171,7 @@ aside.sidenote {
 
     p {
       margin: 0 0 0.5rem 0;
+
       &:last-child {
         margin-bottom: 0;
       }

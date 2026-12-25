@@ -5,13 +5,25 @@ function initSidenotes() {
   const article = document.querySelector("article")
   if (!article) return
 
-  // Clean up any existing sidenotes from prior SPA renders
+  // Clean up any existing sidenotes and heading from prior SPA renders
   article.querySelectorAll("aside.sidenote").forEach((el) => el.remove())
+  document.querySelectorAll(".sidenotes-heading").forEach((el) => el.remove())
 
   const footnoteSection = article.querySelector("section[data-footnotes]")
   if (!footnoteSection) return
 
   const refs = article.querySelectorAll('sup > a[href^="#user-content-fn-"]')
+  if (refs.length === 0) return
+
+  // Inject the Footnotes heading into the right sidebar
+  const rightSidebar = document.querySelector(".sidebar.right")
+  if (rightSidebar) {
+    const heading = document.createElement("h3")
+    heading.className = "sidenotes-heading"
+    heading.textContent = "Footnotes"
+    rightSidebar.prepend(heading)
+  }
+
   refs.forEach((link, idx) => {
     const targetId = link.getAttribute("href")?.slice(1)
     if (!targetId) return
