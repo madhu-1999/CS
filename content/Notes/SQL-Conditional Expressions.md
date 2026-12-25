@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-12-24 09:52
-modified: 2026-12-24 04:49
-published: 2026-12-25T00:49:45.077Z
+modified: 2026-12-24 04:52
+published: 2026-12-25T00:52:47.380Z
 tags:
   - sql
   - postgres
@@ -13,10 +13,10 @@ aliases:
 # `CASE` 
 [^1]
 + [k] Use to add conditional logic to queries.
-> Similar to an `If/Else` expression, returning result when the first matching condition is found.
+Similar to an `If/Else` expression, returning result when the first matching condition is found.
 
 + [?] When to use `CASE`?
-> Use when you want to <mark style="background: #FF5582A6;">derive new columns</mark> for analytics.
+Use when you want to <mark style="background: #FF5582A6;">derive new columns</mark> for analytics.
 
 ## Syntax
 
