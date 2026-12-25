@@ -160,8 +160,8 @@ plugins:
   - source: "@quartz-community/graph"
     enabled: true
     layout:
-      position: left
-      priority: 60
+      position: afterBody
+      priority: 20
   - source: "@quartz-community/search"
     enabled: true
     layout:
