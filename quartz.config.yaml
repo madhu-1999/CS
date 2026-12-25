@@ -91,8 +91,8 @@ plugins:
       collapseByDefault: false
       layout: modern
     layout:
-      position: right
-      priority: 30
+      position: left
+      priority: 70
   - source: "@quartz-community/description"
     enabled: true
     order: 70
@@ -160,8 +160,8 @@ plugins:
   - source: "@quartz-community/graph"
     enabled: true
     layout:
-      position: right
-      priority: 10
+      position: lrft
+      priority: 60
   - source: "@quartz-community/search"
     enabled: true
     layout:
@@ -173,8 +173,8 @@ plugins:
   - source: "@quartz-community/backlinks"
     enabled: true
     layout:
-      position: right
-      priority: 50
+      position: afterBody
+      priority: 10
   - source: "@quartz-community/article-title"
     enabled: true
     layout:
@@ -269,6 +269,9 @@ plugins:
       exportPadding: 20
     order: 50
 layout:
+  sidebars:
+    left: scroll
+    right: static 
   groups:
     toolbar:
       priority: 35
