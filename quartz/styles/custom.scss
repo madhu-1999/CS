@@ -28,107 +28,57 @@ figure[data-rehype-pretty-code-figure] {
 } 
 
 /* Custom Obsidian Checkbox Icon Colors */
-li:is([data-task], [data-task-char]) > input[type="checkbox"],
-li:is([data-task], [data-task-char]) > p > input[type="checkbox"] {
-  background-color: transparent !important;
-  border-color: transparent !important;
-}
-
 /* Important point (*) */
 li:is([data-task="*"], [data-task-char="*"]) {
   --checkbox-color: #e5b567;
-}
-li:is([data-task="*"], [data-task-char="*"]) > :is(input[type="checkbox"], p > input[type="checkbox"]) {
-  color: #e5b567 !important;
-  accent-color: #e5b567 !important;
 }
 
 /* Question (?) */
 li:is([data-task="?"], [data-task-char="?"]) {
   --checkbox-color: #e87d3e;
 }
-li:is([data-task="?"], [data-task-char="?"]) > :is(input[type="checkbox"], p > input[type="checkbox"]) {
-  color: #e87d3e !important;
-  accent-color: #e87d3e !important;
-}
 
 /* Cautionary point (!) */
 li:is([data-task="!"], [data-task-char="!"]) {
   --checkbox-color: #d65d0e;
-}
-li:is([data-task="!"], [data-task-char="!"]) > :is(input[type="checkbox"], p > input[type="checkbox"]) {
-  color: #d65d0e !important;
-  accent-color: #d65d0e !important;
 }
 
 /* Disadvantage (c) */
 li:is([data-task="c"], [data-task-char="c"]) {
   --checkbox-color: #cc241d;
 }
-li:is([data-task="c"], [data-task-char="c"]) > :is(input[type="checkbox"], p > input[type="checkbox"]) {
-  color: #cc241d !important;
-  accent-color: #cc241d !important;
-}
 
 /* Advantage (p) */
 li:is([data-task="p"], [data-task-char="p"]) {
   --checkbox-color: #98971a;
-}
-li:is([data-task="p"], [data-task-char="p"]) > :is(input[type="checkbox"], p > input[type="checkbox"]) {
-  color: #98971a !important;
-  accent-color: #98971a !important;
 }
 
 /* Noteworthy point (i) */
 li:is([data-task="i"], [data-task-char="i"]) {
   --checkbox-color: #458588;
 }
-li:is([data-task="i"], [data-task-char="i"]) > :is(input[type="checkbox"], p > input[type="checkbox"]) {
-  color: #458588 !important;
-  accent-color: #458588 !important;
-}
 
 /* Higher/more (u) - Green/Teal */
 li:is([data-task="u"], [data-task-char="u"]) {
   --checkbox-color: #689d6a;
-}
-li:is([data-task="u"], [data-task-char="u"]) > :is(input[type="checkbox"], p > input[type="checkbox"]) {
-  color: #689d6a !important;
-  accent-color: #689d6a !important;
 }
 
 /* Lower/less (d) - Red/Coral */
 li:is([data-task="d"], [data-task-char="d"]) {
   --checkbox-color: #fb4934;
 }
-li:is([data-task="d"], [data-task-char="d"]) > :is(input[type="checkbox"], p > input[type="checkbox"]) {
-  color: #fb4934 !important;
-  accent-color: #fb4934 !important;
-}
 
 /* Bookmark (b) - Red/Coral */
 li:is([data-task="b"], [data-task-char="b"]) {
   --checkbox-color: #fb4934;
-}
-li:is([data-task="b"], [data-task-char="b"]) > :is(input[type="checkbox"], p > input[type="checkbox"]) {
-  color: #fb4934 !important;
-  accent-color: #fb4934 !important;
 }
 
 /* Key point (k) - Gold/Amber */
 li:is([data-task="k"], [data-task-char="k"]) {
   --checkbox-color: #fabd2f;
 }
-li:is([data-task="k"], [data-task-char="k"]) > :is(input[type="checkbox"], p > input[type="checkbox"]) {
-  color: #fabd2f !important;
-  accent-color: #fabd2f !important;
-}
 
 /* General idea/My thoughts (I) - Purple */
 li:is([data-task="I"], [data-task-char="I"]) {
   --checkbox-color: #b16286;
-}
-li:is([data-task="I"], [data-task-char="I"]) > :is(input[type="checkbox"], p > input[type="checkbox"]) {
-  color: #b16286 !important;
-  accent-color: #b16286 !important;
 }
