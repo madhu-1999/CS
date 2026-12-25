@@ -25,7 +25,7 @@ function initSidenotes() {
     aside.setAttribute("aria-label", "Sidenote " + (idx + 1))
 
     // Clone content and strip the trailing back-reference arrow
-    const clone = footnoteLi.cloneNode(true) as HTMLElement
+    const clone = footnoteLi.cloneNode(true)
     clone.querySelectorAll("a[data-footnote-backref]").forEach((backref) => backref.remove())
 
     const num = document.createElement("span")
