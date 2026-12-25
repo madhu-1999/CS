@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-11-25 20:39
-modified: 2026-11-26 05:36
-published: 2026-11-27T01:36:41.151Z
+modified: 2026-12-25 02:40
+published: 2026-12-25T22:40:05.572Z
 tags:
   - sql
   - postgres
@@ -18,15 +18,16 @@ aliases:
 5. [`GROUP BY` Clause](Notes/SQL-GROUP%20BY%20Clause.md)
 6. [Joins](Notes/SQL-Joins.md)
 7. [Set Operators](Notes/SQL-Set%20Operators.md)
-## Intermediate Topics
+# Intermediate Topics
 1. [SQL-Conditional Expressions](SQL-Conditional%20Expressions)
 2. [Advanced Joins](Notes/SQL-Advanced%20Joins.md)
 3. [SQL-Math, String And Date Functions](SQL-Math,%20String%20And%20Date%20Functions)
-## Advanced Topics
-1. [SQL-Subqueries and CTEs](SQL-Subqueries%20and%20CTEs)
-2. [Window Functions](Notes/SQL-Window%20Functions.md)
-3. [SQL-Grouping Sets](SQL-Grouping%20Sets)
-## Order of Execution
+# Advanced Topics
+1. [SQL-Subqueries](Notes/SQL-Subqueries.md)
+2. [SQL-CTE](SQL-CTE)
+3. [Window Functions](Notes/SQL-Window%20Functions.md)
+4. [SQL-Grouping Sets](SQL-Grouping%20Sets)
+
 # Order of Execution
 1. `FROM`, `JOIN`
 2. `WHERE`
