@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-12-24 09:52
-modified: 2026-12-24 04:46
-published: 2026-12-25T00:46:36.804Z
+modified: 2026-12-24 04:49
+published: 2026-12-25T00:49:45.077Z
 tags:
   - sql
   - postgres
@@ -208,10 +208,11 @@ FROM Products;
 # `COALESCE`
 [^2]
 + [k] It returns the <mark style="background: #FF5582A6;">first <b>non-null</b> value</mark> from a list of expressions. 
-> If all values are `NULL`, it returns `NULL`.
-> The arguments must all be convertible to a common datatype, which will be the type of the result
++ [!] If all values are `NULL`, it returns `NULL`.
+The arguments must all be convertible to a common datatype, which will be the type of the result
+
 + [?] When to use?
-> Use to handle `NULL` values or for complex fallback logic.
+Use to handle `NULL` values or for complex fallback logic.
 ## Syntax
 ```sql
 --This returns `description` if it is not null, otherwise `short_description` if it is not null, otherwise `(none)`.
