@@ -31,8 +31,8 @@ figure[data-rehype-pretty-code-figure] {
 li[data-task] li[data-task] > input[type="checkbox"],
 li[data-task] li[data-task] > input[type="checkbox"]::before,
 li[data-task] li[data-task] > input[type="checkbox"]::after {
-  mask-image: revert 
-  -webkit-mask-image: revert 
+  mask-image: revert;
+  -webkit-mask-image: revert;
 }
 
 /* Custom Obsidian Checkbox Icon Colors */
