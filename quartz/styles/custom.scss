@@ -27,6 +27,14 @@ figure[data-rehype-pretty-code-figure] {
   margin: 1rem 0 !important;
 }
 
+/* Prevent ANY parent task icon mask-image from leaking into nested subpoints */
+li[data-task] li[data-task] > input[type="checkbox"],
+li[data-task] li[data-task] > input[type="checkbox"]::before,
+li[data-task] li[data-task] > input[type="checkbox"]::after {
+  mask-image: revert !important;
+  -webkit-mask-image: revert !important;
+}
+
 /* Custom Obsidian Checkbox Icon Colors */
 li[data-task] > input[type="checkbox"] {
   background-color: transparent !important;
