@@ -27,14 +27,6 @@ figure[data-rehype-pretty-code-figure] {
   margin: 1rem 0 !important;
 }
 
-/* Prevent ANY parent task icon mask-image from leaking into nested subpoints */
-li[data-task] li[data-task] > input[type="checkbox"],
-li[data-task] li[data-task] > input[type="checkbox"]::before,
-li[data-task] li[data-task] > input[type="checkbox"]::after {
-  mask-image: initial;
-  -webkit-mask-image: initial;
-}
-
 /* Custom Obsidian Checkbox Icon Colors */
 li[data-task] > input[type="checkbox"] {
   background-color: transparent !important;
@@ -75,8 +67,6 @@ li[data-task="c"] {
 li[data-task="c"] > input[type="checkbox"] {
   color: #cc241d !important;
   accent-color: #cc241d !important;
-  mask-image: url("/content/Assets/icons/con.svg");
-  -webkit-mask-image: url("/content/Assets/icons/con.svg");
 }
 
 /* Advantage (p) */
